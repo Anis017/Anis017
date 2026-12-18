@@ -40,14 +40,13 @@
 ```yaml
 nom:        Anis Boudjadja
 formation:  Licence MIASHS, Université Paris Nanterre  →  MIAGE
-avant:      Licence Informatique & SI, Université de Namur
 experience: 3 ans de pilotage de projet (équipe de 5 développeurs)
 langues:    [Français, Anglais C2, Arabe, Kabyle]
 passions:   [Cryptographie, IA symbolique, Blockchain, Méthodes agiles]
 base:       Paris, France 🇫🇷
 ```
 
-- 📋 **Chef de projet chez CSLabs Namur** : cadrage, sprints, reporting hebdomadaire, livraison dans les délais
+- 📋 **Chef de projet** : cadrage, sprints, reporting hebdomadaire, livraison dans les délais
 - 📊 Culture analytique solide : **Python, SQL, R, statistiques, Machine Learning**
 - 🎤 **5+ ateliers techniques** animés devant 30+ participants
 - 🧠 Toujours en train d'apprendre un nouveau langage ou paradigme
